@@ -1,0 +1,41 @@
+{
+  "orderId": 10457,
+  "status": "PAID",
+  "totalPrice": 25990.50,
+  "customer": {
+    "firstName": "Ivan",
+    "lastName": "Petrov",
+    "email": "ivan.petrov@example.com",
+    "phone": "+79991234567"
+  },
+  "delivery": {
+    "city": "Moscow",
+    "street": "Lenina",
+    "house": "15",
+    "apartment": 42,
+    "deliveryDate": "2025-02-15"
+  },
+  "items": [
+    {
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 1990.50,
+      "quantity": 2,
+      "available": true
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 7500.00,
+      "quantity": 1,
+      "available": true
+    },
+    {
+      "name": "USB-C Cable",
+      "category": "Accessories",
+      "price": 999.50,
+      "quantity": 3,
+      "available": false
+    }
+  ]
+}
